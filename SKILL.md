@@ -9,6 +9,8 @@ description: >-
   "good first issue" opportunities, or run an autonomous bug-hunting run.
 ---
 
+> **Superseded by [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter).** This file is kept for history only.
+
 # OSS Bug Hunter
 
 Turn the agent into a disciplined open-source contributor. The goal is never

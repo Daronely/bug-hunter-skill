@@ -1,3 +1,5 @@
+> **Superseded by [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter).** This file is kept for history only.
+
 # Autonomous Bug-Hunt Prompt
 
 Everything below the line is a ready-to-run prompt for a capable AI coding
