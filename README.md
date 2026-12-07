@@ -1,4 +1,4 @@
-# bug-hug-hunter-skill → moved to [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter)
+# bug-hunter-skill → moved to [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter)
 
 > **This repository is superseded.** The skill, the prompt and the tooling now
 > live in **[Daronely/jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter)**,
